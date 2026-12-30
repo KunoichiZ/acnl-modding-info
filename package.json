@@ -38,7 +38,7 @@
   },
   "devDependencies": {
     "node-sass": "9.0.0",
-    "nodemon": "^3.1.14",
+    "nodemon": "^3.1.15",
     "sass-loader": "^17.2.0"
   },
   "resolutions": {
